@@ -7,7 +7,7 @@ license = "MIT"
 repository = "https://github.com/snehilshah/zellij-gleambar"
 
 [dependencies]
-zellij-tile = "0.45.1"
+zellij-tile = "0.46.1"
 unicode-width = { version = "0.2.2", default-features = false }
 
 [profile.release]
